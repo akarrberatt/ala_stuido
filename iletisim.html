@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr" data-page="iletisim">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim — Ala Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo_ala.jpg" alt="Ala Studio Logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav.home">Anasayfa</a></li>
+      <li><a href="hakkimizda.html" data-i18n="nav.about">Hakkımızda</a></li>
+      <li><a href="atolyelerimiz.html" data-i18n="nav.workshops">Atölyelerimiz</a></li>
+      <li><a href="ekibimiz.html" data-i18n="nav.team">Ekibimiz</a></li>
+      <li><a href="koleksiyonlar.html" data-i18n="nav.collections">Koleksiyonlar</a></li>
+      <li><a href="projeler.html" data-i18n="nav.projects">Projeler</a></li>
+      <li><a href="basin.html" data-i18n="nav.press">Basın</a></li>
+      <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="teslimat.html" data-i18n="nav.delivery">Teslimat</a></li>
+      <li><a href="iletisim.html" class="aktif" data-i18n="nav.contact">İletişim</a></li>
+    </ul>
+    <a href="#" class="nav-lang" id="lang-btn"><span data-lang="tr">TR</span> | <span data-lang="en">EN</span></a>
+  </nav>
+
+  <div class="sayfa-ici">
+
+    <div class="sayfa-baslik">
+      <p data-i18n="iletisim.page_subtitle">Bize Ulaşın</p>
+      <h1 data-i18n="iletisim.page_heading">İletişim</h1>
+    </div>
+
+    <section class="bolum">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;">
+
+        <!-- FORM -->
+        <div>
+          <p class="bolum-altyazi" data-i18n="iletisim.form_label">Mesaj Gönderin</p>
+          <h2 class="bolum-baslik" data-i18n="iletisim.form_heading">Proje Başlatalım</h2>
+          <div class="cizgi-altin"></div>
+          <p style="font-size: 14px; color: var(--renk-gri); margin: 20px 0 36px; line-height: 1.8;" data-i18n="iletisim.form_desc">Projeniz, özel sipariş talebiniz veya atölye etkinlikleri hakkında bizimle iletişime geçin. En kısa sürede dönüş yapacağız.</p>
+
+          <div class="form-grup">
+            <label data-i18n="iletisim.form_name">Ad Soyad</label>
+            <input type="text" data-i18n-placeholder="iletisim.form_name_ph" placeholder="Adınızı girin">
+          </div>
+          <div class="form-grup">
+            <label data-i18n="iletisim.form_email">E-posta</label>
+            <input type="email" placeholder="ornek@mail.com">
+          </div>
+          <div class="form-grup">
+            <label data-i18n="iletisim.form_phone">Telefon</label>
+            <input type="tel" placeholder="+90 5XX XXX XX XX">
+          </div>
+          <div class="form-grup">
+            <label data-i18n="iletisim.form_subject">Konu</label>
+            <select>
+              <option value="" data-i18n="iletisim.form_select">Seçiniz</option>
+              <option data-i18n="iletisim.form_opt1">Mimari Proje</option>
+              <option data-i18n="iletisim.form_opt2">İç Mekân Tasarımı</option>
+              <option data-i18n="iletisim.form_opt3">Koleksiyon / Ürün</option>
+              <option data-i18n="iletisim.form_opt4">Atölye Rezervasyonu</option>
+              <option data-i18n="iletisim.form_opt5">Basın</option>
+              <option data-i18n="iletisim.form_opt6">Diğer</option>
+            </select>
+          </div>
+          <div class="form-grup">
+            <label data-i18n="iletisim.form_msg">Mesajınız</label>
+            <textarea data-i18n-placeholder="iletisim.form_msg_ph" placeholder="Projeniz veya talebiniz hakkında bize bilgi verin..."></textarea>
+          </div>
+          <button class="btn-koyu" style="border: none; cursor: pointer; font-family: var(--font-metin);" data-i18n="iletisim.form_submit">GÖNDER</button>
+        </div>
+
+        <!-- BİLGİLER -->
+        <div>
+          <p class="bolum-altyazi" data-i18n="iletisim.info_label">Adres & Bilgiler</p>
+          <h2 class="bolum-baslik" data-i18n="iletisim.info_heading">Bizi Ziyaret Edin</h2>
+          <div class="cizgi-altin"></div>
+
+          <div style="margin-top: 36px; display: flex; flex-direction: column; gap: 30px;">
+            <div>
+              <h4 style="font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--renk-altin); margin-bottom: 8px; font-weight: 500;" data-i18n="iletisim.addr_label">Adres</h4>
+              <p style="font-size: 14px; color: var(--renk-gri); line-height: 1.8;" data-i18n-html="iletisim.addr_text">Levent Mah. Büyükdere Cad. No: 128<br>Beşiktaş, İstanbul / Türkiye</p>
+            </div>
+            <div>
+              <h4 style="font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--renk-altin); margin-bottom: 8px; font-weight: 500;" data-i18n="iletisim.phone_label">Telefon</h4>
+              <p style="font-size: 14px; color: var(--renk-gri);">+90 212 123 45 67</p>
+            </div>
+            <div>
+              <h4 style="font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--renk-altin); margin-bottom: 8px; font-weight: 500;" data-i18n="iletisim.email_label">E-posta</h4>
+              <p style="font-size: 14px; color: var(--renk-gri);" data-i18n-html="iletisim.emails_text">info@alastudio.com<br>basin@alastudio.com</p>
+            </div>
+            <div>
+              <h4 style="font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--renk-altin); margin-bottom: 8px; font-weight: 500;" data-i18n="iletisim.hours_label">Çalışma Saatleri</h4>
+              <p style="font-size: 14px; color: var(--renk-gri); line-height: 1.8;" data-i18n-html="iletisim.hours_text">Pazartesi – Cuma: 09:00 – 18:00<br>Cumartesi: 10:00 – 14:00<br>Pazar: Kapalı</p>
+            </div>
+          </div>
+
+          <!-- HARİTA -->
+          <div style="margin-top: 40px; height: 240px; border: 1px solid var(--renk-cizgi); overflow: hidden;">
+            <iframe
+              src="https://maps.google.com/maps?q=B%C3%BCy%C3%BCkdere+Cad.+No:128+Levent+Be%C5%9Fikta%C5%9F+%C4%B0stanbul&hl=tr&z=15&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0; display:block;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ala Studio Konumu">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="footer-bilgi">
+      <span data-i18n="footer.phone">Telefon: +90 212 123 45 67</span>
+      <span data-i18n="footer.email">E-posta: info@alastudio.com</span>
+      <span data-i18n="footer.address">Adres: Levent, İstanbul / Türkiye</span>
+    </div>
+    <div class="footer-bilgi" data-i18n="footer.copyright">&copy; 2025 Ala Studio. Tüm hakları saklıdır.</div>
+  </footer>
+
+  <script src="lang.js"></script>
+</body>
+</html>
